@@ -6,3 +6,4 @@ Analizando la relación entre la salud dental y el tener más o menos riqueza
 * Más rico supone mejor asistencia sanitaria y mejor para los dientes?
 * Más rico supone un status de máyor cuidado dental?
 
+- Trabajo universitario
